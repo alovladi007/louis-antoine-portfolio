@@ -63,7 +63,7 @@ class AIAssistantBackendV2 {
                 portfolio: "https://alovladi007.github.io/louis-antoine-portfolio/",
                 github: "https://github.com/alovladi007",
                 linkedin: "https://www.linkedin.com/in/louis-antoine-333199a0",
-                summary: "Hardware engineer across mmWave RF, GaN devices, and semiconductor process. Interested in architecture, system integration, and trade space work. Production-floor experience at ASML Wilton (Senior Production Technician on the YieldStar optical metrology platform). Current quality control NDT inspection at General Dynamics Electric Boat on Virginia and Columbia class submarine programs. Graduate device research at UConn on AlGaN/GaN HEMT electrothermal TCAD modeling. US Army veteran."
+                summary: "Electrical engineer (M.S., UConn) with semiconductor metrology production experience at ASML, GaN device research at UConn and naval quality inspection at General Dynamics Electric Boat (January to July 2026). US Army veteran."
             },
 
             // Featured projects — these are real pages on the portfolio site.
@@ -71,87 +71,75 @@ class AIAssistantBackendV2 {
             // have been removed; only the title, category, summary, and the
             // canonical URL remain so the assistant can route users there.
             projects: {
-                "mmwave-rf": {
-                    title: "mmWave RF Frontend Design",
-                    category: "Communications & RF",
-                    description: "28 GHz 5G NR (n257 band) phased-array RF frontend study with beamforming, GaN PA, and LNA design.",
-                    url: "projects/comms/mmwave-rf-complete.html",
-                    tools_used: ["Keysight ADS", "ANSYS HFSS", "Cadence", "MATLAB", "Python"]
+                "spectra-lab": {
+                    "title": "SPECTRA-Lab",
+                    "category": "Semiconductor Characterization",
+                    "description": "Semiconductor characterization and lab management platform with instrument data handling, statistical process control, an electronic lab notebook and lab records. Built from fab and metrology experience.",
+                    "url": "https://github.com/alovladi007/SPECTRA-Lab",
+                    "tools_used": [
+                        "Python",
+                        "SPC",
+                        "LIMS and ELN"
+                    ]
                 },
-
-                "riscv-soc": {
-                    title: "RISC-V SoC with Custom Accelerators",
-                    category: "Power Electronics & Hardware",
-                    description: "64-bit RISC-V processor with ML and crypto accelerators on a 2D mesh NoC; Verilog/SystemVerilog implementation with UVM verification flow.",
-                    url: "projects/power-electronics/riscv-soc-complete.html",
-                    tools_used: ["Verilog", "SystemVerilog", "UVM", "Vivado", "ModelSim"]
+                "cerebro-os": {
+                    "title": "Cerebro OS",
+                    "category": "Neuroscience and EEG Research",
+                    "description": "Browser workspace for neuroscience, oncology and EEG device engineering: paired screening and quantitative synthesis of studies, and reproducible comparison of EEG recordings against a frozen device model. Runs offline with no npm dependencies.",
+                    "url": "https://github.com/alovladi007/CERBRO-OS",
+                    "tools_used": [
+                        "JavaScript",
+                        "Node.js",
+                        "ONNX Runtime Web"
+                    ]
                 },
-
-                "cryptography": {
-                    title: "Cryptography Research",
-                    category: "Research",
-                    description: "Survey and implementation of post-quantum cryptography algorithms (CRYSTALS-Kyber, Dilithium, FALCON, SPHINCS+) with hardware acceleration.",
-                    url: "research/cryptography-research.html",
-                    tools_used: ["Python", "C", "Verilog", "FPGA"]
+                "aurora-nav": {
+                    "title": "AURORA-NAV",
+                    "category": "Navigation and Estimation",
+                    "description": "Simulation platform for underwater vehicle navigation without GPS, fusing inertial, Doppler velocity and acoustic positioning data with an extended Kalman filter.",
+                    "url": "https://github.com/alovladi007/AURORA-NAV",
+                    "tools_used": [
+                        "Python",
+                        "FastAPI",
+                        "Kalman Filtering"
+                    ]
                 },
-
-                "pcm": {
-                    title: "Phase-Change Memory (GST) Research",
-                    category: "Semiconductor Research",
-                    description: "Ge₂Sb₂Te₅ (GST) phase-change memory device modeling, materials engineering, and circuit/array design.",
-                    url: "projects/semiconductor/pcm-complete-project.html",
-                    tools_used: ["Python", "MATLAB", "Device simulation"]
+                "eureka": {
+                    "title": "EUREKA",
+                    "category": "Learning Platform",
+                    "description": "Learning platform with mathematics (AXIOM), chemistry (OCTET), biochemistry (HELIX) and physics (NOETHER) apps that share one sign in. AXIOM checks answers with a computer algebra system and Lean 4 and tracks mastery with Bayesian knowledge tracing. Private repository.",
+                    "url": "innovation-projects.html",
+                    "tools_used": [
+                        "TypeScript",
+                        "Next.js",
+                        "FastAPI",
+                        "PostgreSQL",
+                        "Lean 4"
+                    ]
                 },
-
-                "duv-energy-deposition": {
-                    title: "DUV Energy Deposition: Monte Carlo vs Double Gaussian",
-                    category: "Semiconductor Research",
-                    description: "Compares aerial-image energy deposition predicted by a Double-Gaussian PSF against a Monte Carlo particle model. Includes partial-coherence modeling, flare analysis, swing curves, and statistical validation with PDF report generation.",
-                    url: "projects/semiconductor/duv-energy-deposition-project.html",
-                    tools_used: ["Python", "MATLAB", "Monte Carlo simulation"]
+                "luma-ip": {
+                    "title": "LUMA IP",
+                    "category": "IP Management",
+                    "description": "Patent drafting and IP management platform with a Next.js app, a NestJS API with multifactor sign in, and a Python service for claim drafting and semantic prior art search. Private repository.",
+                    "url": "innovation-projects.html",
+                    "tools_used": [
+                        "TypeScript",
+                        "Next.js",
+                        "NestJS",
+                        "Python",
+                        "pgvector"
+                    ]
                 },
-
-                "quantum-memory-eit": {
-                    title: "EIT Computational Study: Slow Light and Quantum Memory in 87Rb",
-                    category: "Quantum (undergraduate)",
-                    description: "Undergraduate computational study of Electromagnetically Induced Transparency (EIT) in 87Rb-style atomic systems, reproducing slow-light and quantum memory phenomena from the published literature.",
-                    url: "projects/quantum/quantum-memory-project.html",
-                    tools_used: ["Python", "MATLAB"]
-                },
-
-                "maxwell-bloch-eit": {
-                    title: "Full Maxwell-Bloch Simulation for EIT",
-                    category: "Quantum",
-                    description: "Simulation framework for quantum-optics experiments based on Maxwell-Bloch equations: Doppler broadening, pulse storage and retrieval, geometry effects.",
-                    url: "research/maxwell-bloch-eit-project.html",
-                    tools_used: ["Python", "Density-matrix formalism"]
-                },
-
-                "vertical-gan": {
-                    title: "Vertical GaN Power Electronics",
-                    category: "Power Electronics",
-                    description: "Vertical-architecture GaN FETs for >1 kV power devices, combining GaN switching speed with SiC-class voltage handling for EV drivetrains and utility-scale converters.",
-                    url: "demos/vertical-gan-project.html",
-                    tools_used: ["MATLAB", "Sentaurus / TCAD", "Python"]
-                },
-
-                "silicon-photonics-ring": {
-                    title: "Silicon Photonics — Microring Resonator WDM Filter",
-                    category: "Photonics",
-                    description: "Design and FDTD simulation of a silicon microring resonator WDM filter at 1550 nm. Q ≈ 1950, ER ≥ 20 dB, FSR ≈ 100 GHz.",
-                    url: "projects/semiconductor/silicon-photonics-project.html",
-                    tools_used: ["Lumerical FDTD", "Python", "PIC layout tools"]
-                },
-
-                "semi-process-optimization": {
-                    title: "Semiconductor Process Optimization",
-                    category: "Semiconductor Process",
-                    description: "ML-driven process control combining CatBoost virtual metrology, double-EWMA control, and SPC/FDC integration across lithography, etch, and deposition modules.",
-                    url: "projects/semiconductor/semiconductor-optimization-complete-suite.html",
-                    tools_used: ["Python", "CatBoost", "EWMA", "SPC/FDC"]
+                "thin-film": {
+                    "title": "Optical Thin-Film Metrology",
+                    "category": "Photonics",
+                    "description": "Reflectometry simulation suite with a transfer matrix model, FFT analysis and thickness fitting.",
+                    "url": "projects/semiconductor/thin-film-metrology-complete.html",
+                    "tools_used": [
+                        "Python"
+                    ]
                 }
             },
-
             // Skills — adapted from the resume's "Skills" section and the
             // homepage Skills section. Programming list is intentionally
             // small and honest; tooling and domains reflect actual ASML +
@@ -936,9 +924,7 @@ The array factor is AF(θ,φ) = Σ w_n · exp(j·k·r_n·û), where w_n are the 
 • Maintaining phase coherence across many elements
 • Mutual coupling between antenna elements
 • Wideband matching at mmWave frequencies
-• Calibration and per-element variation
-
-For my own work in this area, see the mmWave RF Frontend project page: \`${proj ? proj.url : 'projects/comms/mmwave-rf-complete.html'}\`.`;
+• Calibration and per-element variation`;
     }
 
     explainPipeline() {
@@ -1003,7 +989,7 @@ For my PCM/GST research page, see: \`${proj ? proj.url : 'projects/semiconductor
             const proj1 = this.knowledgeBase.projects[entities.projects[0]];
             const proj2 = this.knowledgeBase.projects[entities.projects[1]];
             if (!proj1 || !proj2) {
-                return "I couldn't match both projects you mentioned. Try names like 'mmWave RF', 'RISC-V SoC', 'cryptography', or 'PCM'.";
+                return "I couldn't match both projects you mentioned. Try names like 'SPECTRA-Lab', 'Cerebro OS', 'AURORA-NAV' or 'EUREKA'.";
             }
             const tools1 = (proj1.tools_used || []).join(', ') || '—';
             const tools2 = (proj2.tools_used || []).join(', ') || '—';

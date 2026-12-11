@@ -1,5 +1,5 @@
 /**
- * Floating "Ask the AI Assistant" chat bubble.
+ * Floating "Ask the Portfolio Guide" chat bubble.
  * Auto-injected near the bottom-right of any page that loads this script.
  * Hides itself on the chatbot pages so it doesn't loop.
  *
@@ -84,12 +84,12 @@
     var a = document.createElement('a');
     a.className = 'cb-bubble';
     a.href = target;
-    a.setAttribute('aria-label', 'Ask the AI Assistant');
-    a.title = 'Ask the AI Assistant';
+    a.setAttribute('aria-label', 'Ask the Portfolio Guide');
+    a.title = 'Ask the Portfolio Guide';
     a.innerHTML =
       '<span class="cb-pulse" aria-hidden="true"></span>' +
       '<i class="fas fa-robot" aria-hidden="true"></i>' +
-      '<span class="cb-label" data-i18n="chatbot.bubble">Ask the AI Assistant</span>';
+      '<span class="cb-label" data-i18n="chatbot.bubble">Ask the Portfolio Guide</span>';
 
     document.body.appendChild(a);
     requestAnimationFrame(function () {
