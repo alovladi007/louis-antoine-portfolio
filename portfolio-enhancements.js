@@ -16,10 +16,10 @@ document.addEventListener('DOMContentLoaded', function() {
     // B. FIX CONTACT SECTION LINKS
     const phoneElements = document.querySelectorAll('.contact-item');
     phoneElements.forEach(item => {
-        if (item.textContent.includes('(203) 360-5619')) {
+        if (item.textContent.includes('(203) 864-0986')) {
             const phoneP = item.querySelector('p');
             if (phoneP) {
-                phoneP.innerHTML = '<a href="tel:+12033605619">(203) 360-5619</a>';
+                phoneP.innerHTML = '<a href="tel:+12038640986">(203) 864-0986</a>';
             }
         }
     });

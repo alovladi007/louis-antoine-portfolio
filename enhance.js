@@ -33,13 +33,13 @@ document.addEventListener('DOMContentLoaded', function() {
     // Fix contact links
     const phoneItems = document.querySelectorAll('.contact-item');
     phoneItems.forEach(item => {
-        if (item.textContent.includes('(203) 360-5619')) {
+        if (item.textContent.includes('(203) 864-0986')) {
             const p = item.querySelector('p');
-            if (p) p.innerHTML = '<a href="tel:+12033605619">(203) 360-5619</a>';
+            if (p) p.innerHTML = '<a href="tel:+12038640986">(203) 864-0986</a>';
         }
-        if (item.textContent.includes('alovladi@gmail.com')) {
+        if (item.textContent.includes('louis.v.antoine@gmail.com')) {
             const p = item.querySelector('p');
-            if (p) p.innerHTML = '<a href="mailto:alovladi@gmail.com">alovladi@gmail.com</a>';
+            if (p) p.innerHTML = '<a href="mailto:louis.v.antoine@gmail.com">louis.v.antoine@gmail.com</a>';
         }
     });
     

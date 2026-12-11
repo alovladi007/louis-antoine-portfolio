@@ -58,12 +58,12 @@ class AIAssistantBackendV2 {
                 name: "Louis Vladimir Antoine",
                 title: "Electrical Engineer",
                 location: "New Haven, CT 06515",
-                email: "alovladi@gmail.com",
-                phone: "(203) 360-5619",
+                email: "louis.v.antoine@gmail.com",
+                phone: "(203) 864-0986",
                 portfolio: "https://alovladi007.github.io/louis-antoine-portfolio/",
                 github: "https://github.com/alovladi007",
                 linkedin: "https://www.linkedin.com/in/louis-antoine-333199a0",
-                summary: "Hardware engineer across mmWave RF, GaN devices, and semiconductor process. Interested in architecture, system integration, and trade space work. Production-floor experience at ASML Wilton (Senior Production Technician on the YieldStar optical metrology platform). Current quality control NDT inspection at General Dynamics Electric Boat on Virginia and Columbia class submarine programs. Graduate device research at UConn on AlGaN/GaN HEMT electrothermal TCAD modeling. US Army veteran. Scheduled for the FE Electrical and Computer Engineering exam."
+                summary: "Hardware engineer across mmWave RF, GaN devices, and semiconductor process. Interested in architecture, system integration, and trade space work. Production-floor experience at ASML Wilton (Senior Production Technician on the YieldStar optical metrology platform). Current quality control NDT inspection at General Dynamics Electric Boat on Virginia and Columbia class submarine programs. Graduate device research at UConn on AlGaN/GaN HEMT electrothermal TCAD modeling. US Army veteran."
             },
 
             // Featured projects — these are real pages on the portfolio site.
@@ -337,8 +337,6 @@ class AIAssistantBackendV2 {
                     { name: "MATLAB Programming for Engineers and Scientists Specialization" }
                 ],
                 scheduled: [
-                    { name: "USPTO Patent Bar" },
-                    { name: "FE Electrical Engineering" },
                     { name: "CompTIA Security+" }
                 ]
             },
