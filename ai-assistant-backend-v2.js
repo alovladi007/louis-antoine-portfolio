@@ -63,7 +63,7 @@ class AIAssistantBackendV2 {
                 portfolio: "https://alovladi007.github.io/louis-antoine-portfolio/",
                 github: "https://github.com/alovladi007",
                 linkedin: "https://www.linkedin.com/in/louis-antoine-333199a0",
-                summary: "Electrical engineer (M.S., UConn) with semiconductor metrology production experience at ASML, GaN device research at UConn and naval quality inspection at General Dynamics Electric Boat (January to July 2026). US Army veteran."
+                summary: "Electrical engineer (M.S., UConn) with semiconductor metrology production experience at ASML, GaN device research at UConn and naval quality inspection at General Dynamics Electric Boat (April to July 2026). US Army veteran."
             },
 
             // Featured projects — these are real pages on the portfolio site.
