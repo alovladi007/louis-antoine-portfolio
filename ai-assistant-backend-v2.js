@@ -147,7 +147,7 @@ class AIAssistantBackendV2 {
             skills: {
                 programming: {
                     proficient: ["Python", "MATLAB", "Bash"],
-                    familiar:   ["JavaScript", "C", "TCL", "Verilog", "SystemVerilog"]
+                    familiar:   ["JavaScript", "TypeScript", "SQL"]
                 },
 
                 semiconductor: {
