@@ -59,7 +59,7 @@ class AIAssistantBackendV2 {
                 title: "Electrical Engineer",
                 location: "New Haven, CT 06515",
                 email: "louis.v.antoine@gmail.com",
-                phone: "(203) 864-0986",
+                phone: "(203) 360-5619 (alternate (203) 864-0986)",
                 portfolio: "https://alovladi007.github.io/louis-antoine-portfolio/",
                 github: "https://github.com/alovladi007",
                 linkedin: "https://www.linkedin.com/in/louis-antoine-333199a0",
